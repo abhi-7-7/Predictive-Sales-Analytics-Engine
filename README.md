@@ -1,5 +1,7 @@
 # Predictive Sales Analytics Engine
 
+[Open the live campaign planner](https://predicteranalyst.streamlit.app/)
+
 **Kickstarter campaign success prediction** · Explore a campaign idea, compare three funding goals and see how the model performed on historical launches.
 
 The prediction is whether a campaign reached its funding goal. The data contains no sales volume or revenue target.

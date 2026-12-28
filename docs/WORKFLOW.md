@@ -25,4 +25,4 @@ Install `python -m pip install -r requirements-dev.txt`, then start `python -m j
 
 ## Release
 
-Run the tests before pushing. The GitHub workflow repeats them on Ubuntu with Python 3.11. Streamlit Community Cloud uses abhi-7-7/Predictive-Sales-Analytics-Engine, branch main, file app.py and root requirements.txt. Use Python 3.11 to match training. No secrets are needed. Verify a country change, an empty title and the performance tab after deployment. To roll back, revert the relevant code and matching model together, rerun tests and push the revert.
+Run the tests before pushing. The GitHub workflow repeats them on Ubuntu with Python 3.11. Streamlit Community Cloud uses abhi-7-7/Predictive-Sales-Analytics-Engine, branch main, file app.py and root requirements.txt. Local training uses Python 3.11. Cloud uses Python 3.14 and a separate NumPy wheel. CI checks both runtimes. No secrets are needed. Verify a country change, an empty title and the performance tab after deployment. To roll back, revert the relevant code and matching model together, rerun tests and push the revert.
