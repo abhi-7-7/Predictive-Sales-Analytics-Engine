@@ -27,9 +27,9 @@ with planner:
         group = left.selectbox("Main category", groups, index=groups.index("Publishing"))
         category = right.selectbox("Category", bundle["categories"][group])
         countries = sorted(bundle["currencies"])
-        country = left.selectbox("Country code", countries, index=countries.index("US"))
+        country = left.selectbox("Country code", countries, index=countries.index("US"), key="country")
         currency = bundle["currencies"][country]
-        goal = right.number_input(f"Funding goal ({currency})", 1, 100_000_000, 5000, step=100)
+        goal = right.number_input(f"Funding goal ({currency})", 1, 100_000_000, 5000, step=100, key="goal")
         launch = left.date_input("Launch date", date.today())
         days = right.number_input("Duration in days", 1, 92, 30)
         st.caption("Results update as you edit. Use the campaign’s local currency.")
