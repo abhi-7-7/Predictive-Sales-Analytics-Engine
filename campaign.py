@@ -11,7 +11,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "Notebook/data/kickstarter_raw.csv"
+DATA = ROOT / "data/kickstarter_raw.csv"
 MODEL = ROOT / "model/campaign.joblib"
 NUMERIC = ["log_goal", "duration", "name_length"]
 CATEGORICAL = ["main_category", "category", "country", "currency", "month", "weekday"]

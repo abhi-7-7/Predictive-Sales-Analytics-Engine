@@ -6,6 +6,19 @@
 
 The prediction is whether a campaign reached its funding goal. The data contains no sales volume or revenue target.
 
+## Project layout
+
+| Location | Purpose |
+| --- | --- |
+| [app.py](app.py) | Streamlit planner and performance dashboard |
+| [campaign.py](campaign.py) | Shared feature preparation and prediction |
+| [train.py](train.py) | Chronological training, threshold selection and evaluation |
+| [data/](data/) | Original Kickstarter CSV used for training |
+| [notebooks/](notebooks/) | 01–04 explore the data. 05–07 train, evaluate and predict. |
+| [model/](model/) | Deployed model bundle and evaluation report |
+| [tests/](tests/) | Automated checks for the model and app |
+| [docs/](docs/) | Architecture, decisions and workflow |
+
 ## Run locally
 
 Use Python 3.11 from the project root.
